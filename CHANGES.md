@@ -40,6 +40,44 @@ with reasons in `PROVENANCE.md` §4.
 None. This import adds audit material only. It makes no new scientific claim
 and does not alter any upstream result.
 
+## 2026-12-20 — synthesis and org alignment
+
+**Upstream commit now vendored:** unchanged (`616829c`).
+
+### Changes to upstream material
+None.
+
+### Additions
+- `docs/SYNTHESIS_2026-12-20.md` — re-read of the thesis. Records the
+  two-register contradiction between the synthesis documents and the
+  methodology documents, identifies what survives (the narrowed
+  non-compensating-interaction claim plus the NVD/DTCC/LBNL evidence),
+  recommends reframing from macro-history to operations research on
+  verification pipelines, and lists eight research work packages with
+  acceptance criteria.
+- `docs/ORG_ALIGNMENT_2026-12-20.md` — code-level read of four Conxian
+  repositories. Records six gateway defects (G1-G6), the nexus #858
+  connection, the business claim-audit gate proposal, and a sequencing table.
+  Includes issue text for the gateway instrumentation work, written without
+  reference to Dual Spiral.
+
+### Removals
+None.
+
+### Effect on conclusions
+The engine-level findings are unchanged. Two new conclusions are added:
+
+1. `conxian_verification_{requests,success,failure}_total` are never
+   incremented in production; the only assignment in the repository is a test
+   fixture at `cmd/gateway/tests/api_tests.rs:3061`. The three published
+   counters are permanently zero while the test suite suggests otherwise.
+2. `latency_tracker` is layered before the `/api/v1` and `/admin/v1` nests in
+   `internal/api/src/routes.rs:697-726`, so request counting excludes the
+   entire API surface.
+
+Both are verification-by-reading, not inference. Neither changes any
+statement about the upstream engine.
+
 ## Template for future entries
 
 ```

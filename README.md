@@ -37,6 +37,19 @@ Short version, with numbers and reproduction in
 
 None of this invalidates the hypothesis. It characterises the engine.
 
+## Where it attaches in the org
+
+[`docs/ORG_ALIGNMENT_2026-12-20.md`](docs/ORG_ALIGNMENT_2026-12-20.md) records
+the code-level read of four Conxian repositories. The headline: the gateway
+cannot currently measure its own request path, and three published verification
+counters are never incremented outside a test fixture. The gateway and nexus
+already exhibit two of the failure mechanisms the thesis describes, by accident.
+
+[`docs/SYNTHESIS_2026-12-20.md`](docs/SYNTHESIS_2026-12-20.md) argues the thesis
+should move from macro-history to operations research on verification
+pipelines, keeps the negative results as its strongest asset, and lists eight
+research work packages with acceptance criteria.
+
 ## What is worth using
 
 | Artifact | Why it stands on its own |
@@ -64,6 +77,8 @@ docs/
   REFERENCES.md       bibliography with per-item verification status
   TRACEABILITY.md     engine term -> literature -> coefficient class
   CONXIAN_APPLICABILITY.md   permitted and prohibited use
+  SYNTHESIS_2026-12-20.md    thesis re-read, reframing, research agenda
+  ORG_ALIGNMENT_2026-12-20.md  per-repo attachment, defects found, sequencing
 extension/
   FINDINGS_2026-12-20.md     verification results
   UPSTREAM_REPORT.md         defect report for upstream
