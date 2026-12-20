@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite the specific version you used."
+title: "The Dual-Spiral Hypothesis: Verification-Dynamics Engine & Empirical Research Atlas"
+version: "1.1.0"
+date-released: "2026-12-17"
+type: software
+authors:
+  - family-names: Mokoka
+    given-names: Botshelo
+repository-code: "https://github.com/botshelomokoka/dual-spiral-hypothesis"
+license: MIT
+abstract: "An open-science research repository and deterministic verification-dynamics simulation engine investigating when expanding arrival velocity outpaces multi-step verification, institutional adaptation, and modular containment (1450–2035). Research text is CC BY 4.0, original code is MIT, and third-party datasets retain their own terms."
+keywords:
+  - complex systems
+  - epistemic triage
+  - kinetic proofreading
+  - institutional adaptation
+  - queueing theory
+  - cybersecurity nvd kev
+  - falsification

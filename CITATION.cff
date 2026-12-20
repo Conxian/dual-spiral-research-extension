@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Cite this repository and the upstream project it derives from. Cite the specific commit."
+title: "Dual-Spiral Research Extension: engine audit and applicability assessment"
+version: "0.1.0"
+date-released: "2026-12-20"
+type: software
+authors:
+  - name: "Conxian"
+repository-code: "https://github.com/Conxian/dual-spiral-research-extension"
+license: MIT
+abstract: >-
+  An audit of the Dual-Spiral Hypothesis verification-dynamics engine. Vendors
+  the upstream engine and research methodology unchanged, adds a reproducible
+  nine-check verification harness, and traces every engine term to the
+  literature it derives from or marks it as an uncalibrated modelling
+  assumption. Contains no new scientific claims and is not approved for any
+  operational decision.
+keywords:
+  - research audit
+  - reproducibility
+  - queueing theory
+  - verification capacity
+  - falsifiability
+references:
+  - type: software
+    title: "The Dual-Spiral Hypothesis: Verification-Dynamics Engine & Empirical Research Atlas"
+    authors:
+      - family-names: Mokoka
+        given-names: Botshelo
+    version: "1.1.0"
+    date-released: "2026-12-17"
+    repository-code: "https://github.com/botshelomokoka/dual-spiral-hypothesis"
+    license: MIT
+    notes: >-
+      Upstream project. Vendored at commit
+      616829ce6e8bb64170dbfefcafc1588bd0c3cd03c4b9aacda668a01a10f7ba0b.
+      Research text is CC BY 4.0; code is MIT.

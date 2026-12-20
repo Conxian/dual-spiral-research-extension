@@ -1,0 +1,22 @@
+# No third-party datasets are redistributed here. See PROVENANCE.md section 4.
+data/*.json
+data/raw_*
+upstream/data/*.json
+upstream/data/raw_*
+
+# Generated / local
+node_modules/
+*.log
+.DS_Store
+.env
+.env.*
+dist/
+build/
+coverage/
+
+# Editor and agent state
+.openhands/
+.agent_tmp/
+.vscode/
+.idea/
+*.swp

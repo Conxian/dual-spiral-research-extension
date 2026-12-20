@@ -1,0 +1,184 @@
+{
+  "upstreamCommit": "616829ce6e8bb64170dbfefcafc1588bd0c3cd03c4b9aacda668a01a10f7ba0b",
+  "profile": "dtcc_t0",
+  "generatedAt": "2026-12-20",
+  "summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "V1",
+      "description": "dtcc_t0 raw arrival/capacity ratio exceeds 1.0 at both ends of the horizon",
+      "passed": true,
+      "observed": {
+        "rawRatio2026": 1.05,
+        "rawRatio2041": 1.13
+      }
+    },
+    {
+      "id": "V2",
+      "description": "effectiveLoad = rawRatio * tauN / (parallelFactor * trustReliability) to 3 dp",
+      "passed": true,
+      "observed": {
+        "effectiveLoad": 0.61,
+        "recomputed": 0.61,
+        "tauN": 2.95,
+        "parallelFactor": 5.22,
+        "trustReliability": 0.973
+      }
+    },
+    {
+      "id": "V3",
+      "description": "verifiedIndex equals arrivalsIndex at every step of the horizon",
+      "passed": true,
+      "observed": {
+        "checked": 16,
+        "distinctDeltas": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "V4",
+      "description": "backlogSharePct = (1 - 1/max(1, effectiveLoad)) * 100 to 1 dp",
+      "passed": true,
+      "observed": {
+        "peakBacklogPct": 0
+      }
+    },
+    {
+      "id": "V5",
+      "description": "cascadeRisk stays below the engine's own 0.68 cascade threshold across the horizon",
+      "passed": true,
+      "observed": {
+        "peakCascadeRisk": 0.064,
+        "threshold": 0.68,
+        "firstCascadeYear": null
+      }
+    },
+    {
+      "id": "V6",
+      "description": "pre-verification sweep: baseline is equilibrated and 0% pre-verification starves the tail",
+      "passed": true,
+      "observed": [
+        {
+          "preverifyShare": 0.94,
+          "effectiveLoad": 0.654,
+          "backlogSharePct": 0,
+          "criticalClearancePct": 100,
+          "tailBacklogPct": 0,
+          "cascadeRisk": 0.064,
+          "effectiveErrorPct": 0.071,
+          "regime": "Pre-Verified Equilibrium"
+        },
+        {
+          "preverifyShare": 0.9,
+          "effectiveLoad": 0.772,
+          "backlogSharePct": 0,
+          "criticalClearancePct": 100,
+          "tailBacklogPct": 0,
+          "cascadeRisk": 0.07,
+          "effectiveErrorPct": 0.071,
+          "regime": "Pre-Verified Equilibrium"
+        },
+        {
+          "preverifyShare": 0.8,
+          "effectiveLoad": 1.065,
+          "backlogSharePct": 6.1,
+          "criticalClearancePct": 99.2,
+          "tailBacklogPct": 7.9,
+          "cascadeRisk": 0.083,
+          "effectiveErrorPct": 0.078,
+          "regime": "Dual-Track Express Bifurcation"
+        },
+        {
+          "preverifyShare": 0.7,
+          "effectiveLoad": 1.359,
+          "backlogSharePct": 26.4,
+          "criticalClearancePct": 99.2,
+          "tailBacklogPct": 34.9,
+          "cascadeRisk": 0.097,
+          "effectiveErrorPct": 0.106,
+          "regime": "Dual-Track Express Bifurcation"
+        },
+        {
+          "preverifyShare": 0.6,
+          "effectiveLoad": 1.652,
+          "backlogSharePct": 39.5,
+          "criticalClearancePct": 99.2,
+          "tailBacklogPct": 52.4,
+          "cascadeRisk": 0.111,
+          "effectiveErrorPct": 0.133,
+          "regime": "Dual-Track Express Bifurcation"
+        },
+        {
+          "preverifyShare": 0.4,
+          "effectiveLoad": 2.24,
+          "backlogSharePct": 55.3,
+          "criticalClearancePct": 99.2,
+          "tailBacklogPct": 73.5,
+          "cascadeRisk": 0.138,
+          "effectiveErrorPct": 0.189,
+          "regime": "Dual-Track Triage Saturation"
+        },
+        {
+          "preverifyShare": 0.2,
+          "effectiveLoad": 2.827,
+          "backlogSharePct": 64.6,
+          "criticalClearancePct": 99.2,
+          "tailBacklogPct": 85.9,
+          "cascadeRisk": 0.151,
+          "effectiveErrorPct": 0.243,
+          "regime": "Dual-Track Triage Saturation"
+        },
+        {
+          "preverifyShare": 0,
+          "effectiveLoad": 3.414,
+          "backlogSharePct": 70.7,
+          "criticalClearancePct": 99.2,
+          "tailBacklogPct": 94,
+          "cascadeRisk": 0.151,
+          "effectiveErrorPct": 0.296,
+          "regime": "Dual-Track Triage Saturation"
+        }
+      ]
+    },
+    {
+      "id": "V7",
+      "description": "with triage enabled the critical lane clears >99% while the tail backlog exceeds 90%",
+      "passed": true,
+      "observed": {
+        "criticalClearancePct": 99.2,
+        "tailBacklogPct": 94
+      }
+    },
+    {
+      "id": "V8",
+      "description": "Morris row reports \"neutral\" for preverifyShare even though its negative arm moves backlog",
+      "passed": true,
+      "observed": {
+        "reportedDirection": "neutral",
+        "reportedSwingPctPts": 6.5,
+        "plusArm": {
+          "preverifyShare": 0.96,
+          "backlogPct": 0
+        },
+        "minusArm": {
+          "preverifyShare": 0.7899999999999999,
+          "backlogPct": 6.5
+        }
+      }
+    },
+    {
+      "id": "V9",
+      "description": "modularity moves cascade risk while leaving backlog unchanged",
+      "passed": true,
+      "observed": {
+        "backlogSwingPctPts": 0,
+        "cascadeSwing": 0.16
+      }
+    }
+  ]
+}

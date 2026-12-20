@@ -1,0 +1,224 @@
+{
+  "benchmarkId": "dual-spiral-cisa-first-nvd-kev-v1",
+  "generatedUtc": "2026-12-20T04:31:55.824Z",
+  "baselineFreezeUtc": "2026-12-17T00:00:00Z",
+  "sourceCensusTimestamp": "2026-12-17T09:06:33.776Z",
+  "nvd2026FeedTimestamp": "2026-12-10T03:01:10.2895329",
+  "frozenBaselinePreserved": true,
+  "kevCatalogVersion": "2026.12.16",
+  "kevCatalogCount": 1850,
+  "window2024_2026": {
+    "totalNonRejected": 190390,
+    "totalAnalyzed": 98496,
+    "totalUnanalyzedInclReceived": 91894,
+    "totalReceivedOnly": 9587,
+    "kevTotal": 624,
+    "kevAnalyzed": 612,
+    "kevUnanalyzedInclReceived": 12,
+    "kevUnanalyzedPct": 1.92,
+    "nonKevTotal": 189766,
+    "nonKevAnalyzed": 97884,
+    "nonKevUnanalyzedInclReceived": 91882,
+    "nonKevUnanalyzedPct": 48.42,
+    "inclusiveDefinition": {
+      "description": "Unanalyzed = Received + Awaiting Analysis + Undergoing Analysis + Deferred",
+      "oddsRatio": 46,
+      "ci95": [
+        26.3,
+        80.5
+      ]
+    },
+    "postInitialTriageSensitivity": {
+      "description": "Sensitivity check excluding CVEs still in initial Received queue from unanalyzed set",
+      "kevUnanalyzedExclReceived": 9,
+      "nonKevUnanalyzedExclReceived": 82298,
+      "oddsRatio": 49.6,
+      "ci95": [
+        26.1,
+        94.2
+      ]
+    }
+  },
+  "annualSeries": [
+    {
+      "year": 2019,
+      "nonRejected": 16107,
+      "analyzedOrModified": 15846,
+      "received": 0,
+      "awaitingOrUndergoing": 15,
+      "deferred": 246,
+      "unanalyzedTotal": 261,
+      "backlogSharePct": 1.62,
+      "kevCount": 119,
+      "kevUnanalyzed": 0,
+      "medianModifiedLagDays": 2471.42
+    },
+    {
+      "year": 2020,
+      "nonRejected": 19405,
+      "analyzedOrModified": 19058,
+      "received": 0,
+      "awaitingOrUndergoing": 15,
+      "deferred": 332,
+      "unanalyzedTotal": 347,
+      "backlogSharePct": 1.79,
+      "kevCount": 146,
+      "kevUnanalyzed": 0,
+      "medianModifiedLagDays": 2100.17
+    },
+    {
+      "year": 2021,
+      "nonRejected": 22620,
+      "analyzedOrModified": 22318,
+      "received": 0,
+      "awaitingOrUndergoing": 18,
+      "deferred": 284,
+      "unanalyzedTotal": 302,
+      "backlogSharePct": 1.34,
+      "kevCount": 216,
+      "kevUnanalyzed": 0,
+      "medianModifiedLagDays": 1729.76
+    },
+    {
+      "year": 2022,
+      "nonRejected": 26469,
+      "analyzedOrModified": 25967,
+      "received": 0,
+      "awaitingOrUndergoing": 13,
+      "deferred": 489,
+      "unanalyzedTotal": 502,
+      "backlogSharePct": 1.9,
+      "kevCount": 135,
+      "kevUnanalyzed": 0,
+      "medianModifiedLagDays": 1370.53
+    },
+    {
+      "year": 2023,
+      "nonRejected": 30680,
+      "analyzedOrModified": 29028,
+      "received": 2,
+      "awaitingOrUndergoing": 45,
+      "deferred": 1605,
+      "unanalyzedTotal": 1652,
+      "backlogSharePct": 5.38,
+      "kevCount": 169,
+      "kevUnanalyzed": 0,
+      "medianModifiedLagDays": 1015.16
+    },
+    {
+      "year": 2024,
+      "nonRejected": 38520,
+      "analyzedOrModified": 29875,
+      "received": 4,
+      "awaitingOrUndergoing": 91,
+      "deferred": 8550,
+      "unanalyzedTotal": 8645,
+      "backlogSharePct": 22.44,
+      "kevCount": 170,
+      "kevUnanalyzed": 0,
+      "medianModifiedLagDays": 684.39
+    },
+    {
+      "year": 2025,
+      "nonRejected": 43776,
+      "analyzedOrModified": 26068,
+      "received": 12,
+      "awaitingOrUndergoing": 370,
+      "deferred": 17326,
+      "unanalyzedTotal": 17708,
+      "backlogSharePct": 40.45,
+      "kevCount": 197,
+      "kevUnanalyzed": 1,
+      "medianModifiedLagDays": 358.45
+    },
+    {
+      "year": 2026,
+      "nonRejected": 108094,
+      "analyzedOrModified": 42553,
+      "received": 9571,
+      "awaitingOrUndergoing": 15752,
+      "deferred": 40218,
+      "unanalyzedTotal": 65541,
+      "backlogSharePct": 60.63,
+      "kevCount": 257,
+      "kevUnanalyzed": 11,
+      "medianModifiedLagDays": 68.52
+    }
+  ],
+  "peakFullMonth": {
+    "month": "2026-11",
+    "total": 17737,
+    "non_rejected": 17210,
+    "analyzed_or_modified": 3335,
+    "received": 2802,
+    "awaiting_or_undergoing": 4367,
+    "deferred": 6706,
+    "kev_total": 35,
+    "kev_unanalyzed": 3,
+    "backlog_share": 0.8062,
+    "partial_month": false
+  },
+  "unanalyzedKevsSample": [
+    {
+      "id": "CVE-2025-46337",
+      "published": "2025-05-01T18:15:57.510",
+      "vulnStatus": "Deferred"
+    },
+    {
+      "id": "CVE-2026-58072",
+      "published": "2026-08-04T17:16:56.633",
+      "vulnStatus": "Awaiting Analysis"
+    },
+    {
+      "id": "CVE-2026-58073",
+      "published": "2026-08-04T17:16:56.930",
+      "vulnStatus": "Awaiting Analysis"
+    },
+    {
+      "id": "CVE-2026-120017",
+      "published": "2026-11-10T01:17:16.803",
+      "vulnStatus": "Awaiting Analysis"
+    },
+    {
+      "id": "CVE-2026-123903",
+      "published": "2026-11-26T11:17:00.283",
+      "vulnStatus": "Awaiting Analysis"
+    },
+    {
+      "id": "CVE-2026-140097",
+      "published": "2026-11-30T23:17:24.230",
+      "vulnStatus": "Received"
+    },
+    {
+      "id": "CVE-2026-136858",
+      "published": "2026-12-02T22:18:30.427",
+      "vulnStatus": "Awaiting Analysis"
+    },
+    {
+      "id": "CVE-2026-142119",
+      "published": "2026-12-07T09:18:45.063",
+      "vulnStatus": "Deferred"
+    },
+    {
+      "id": "CVE-2026-145705",
+      "published": "2026-12-08T18:24:07.037",
+      "vulnStatus": "Undergoing Analysis"
+    },
+    {
+      "id": "CVE-2026-142383",
+      "published": "2026-12-09T22:17:45.913",
+      "vulnStatus": "Received"
+    },
+    {
+      "id": "CVE-2026-147577",
+      "published": "2026-12-09T22:17:53.057",
+      "vulnStatus": "Received"
+    },
+    {
+      "id": "CVE-2026-0342",
+      "published": "2026-12-09T23:17:06.500",
+      "vulnStatus": "Awaiting Analysis"
+    }
+  ],
+  "practitionerNote": "Dual-track prioritization keeps 98.08% of CISA KEV CVEs analyzed across 2024–2026 while 48.42% of non-KEV CVEs (and 60.63% of 2026 non-rejected arrivals) stay unanalyzed in NVD."
+}

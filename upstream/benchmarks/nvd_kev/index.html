@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NIST NVD + CISA KEV Practitioner Mini-Benchmark | Dual-Spiral Research</title>
+    <meta
+      name="description"
+      content="Standalone CISA and FIRST practitioner benchmark measuring NIST NVD 2.0 backlog saturation and CISA KEV dual-track triage odds ratios (2019–2026)."
+    >
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/visualization/styles.css">
+    <script src="./benchmark.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">
+        <strong>Dual-Spiral</strong>
+      </a>
+      <nav class="site-nav" aria-label="Benchmark navigation">
+        <a href="/#engine">Engine</a>
+        <a href="/#arena">Validation &amp; ledger</a>
+        <a href="/benchmarks/nvd_kev/README.md">Benchmark docs</a>
+        <a href="/api/benchmarks/nvd-kev">JSON API</a>
+      </nav>
+      <a class="button button-primary nav-cta" href="/">Back to Atlas</a>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CISA / FIRST / CNA Practitioner Mini-Benchmark</p>
+            <h1>NIST NVD 2.0 Backlog &amp; KEV Dual-Track Triage Odds Ratio</h1>
+          </div>
+          <p class="section-intro">
+            Measuring the prioritization wedge between exploited vulnerabilities (CISA KEV) and the unprioritized CVE tail across 2019–2026 public-domain feeds.
+          </p>
+        </div>
+
+        <div class="engine-telemetry-ribbon">
+          <div class="engine-ribbon-left">
+            <span id="bench-meta-note" class="engine-ribbon-text">Loading public-domain census...</span>
+          </div>
+          <div class="engine-ribbon-actions">
+            <button type="button" class="sim-btn" id="bench-export-btn">Download JSON report</button>
+          </div>
+        </div>
+
+        <div id="bench-kpi-grid" class="engine-kpi-strip bench-kpi-spacing" aria-live="polite"></div>
+
+        <div class="arena-panel">
+          <div class="arena-panel-head">
+            <div>
+              <p class="eyebrow">Annual Census Breakdown (2019–2026)</p>
+              <h3>Verified throughput rebounded +63.2% in 2026, yet unanalyzed backlog hit 60.63%</h3>
+            </div>
+            <p class="arena-panel-note">
+              Counts exclude <code>Rejected</code> records. Unanalyzed total sums <code>Received</code> + <code>Awaiting/Undergoing Analysis</code> + <code>Deferred</code>.
+            </p>
+          </div>
+          <div class="diagram-scroll">
+            <table class="bench-table">
+              <thead>
+                <tr>
+                  <th>Year</th>
+                  <th>Non-Rejected</th>
+                  <th>Analyzed + Mod</th>
+                  <th>Received</th>
+                  <th>Awaiting / Undergoing</th>
+                  <th>Deferred</th>
+                  <th>Backlog %</th>
+                  <th>KEV Unanalyzed</th>
+                </tr>
+              </thead>
+              <tbody id="bench-annual-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="arena-panel">
+          <div class="arena-panel-head">
+            <div>
+              <p class="eyebrow">Priority Express-Lane Gaps</p>
+              <h3>All 12 unanalyzed CISA KEV CVEs flagged in the frozen Dec 17 baseline (NVD feed ts Dec 10)</h3>
+            </div>
+            <p class="arena-panel-note">
+              Immediate practitioner audit targets from the immutable pre-registration baseline (live Dec 19 reconciliation is shown in the header note above).
+            </p>
+          </div>
+          <div class="diagram-scroll">
+            <table class="bench-table">
+              <thead>
+                <tr>
+                  <th>CVE ID</th>
+                  <th>Published Date</th>
+                  <th>Current NVD vulnStatus</th>
+                </tr>
+              </thead>
+              <tbody id="bench-kev-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

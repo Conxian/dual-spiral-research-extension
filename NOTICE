@@ -1,0 +1,29 @@
+Dual-Spiral Research Extension
+Copyright (c) 2026 Conxian
+
+This repository contains material derived from:
+
+  The Dual-Spiral Hypothesis: Verification-Dynamics Engine & Empirical Research Atlas
+  Copyright (c) 2026 Dual-Spiral Hypothesis contributors
+  Author: Botshelo Mokoka
+  https://github.com/botshelomokoka/dual-spiral-hypothesis
+  Vendored at commit 616829ce6e8bb64170dbfefcafc1588bd0c3cd03c4b9aacda668a01a10f7ba0b
+
+  Original code: MIT License (see LICENSE-CODE)
+  Original research text: CC BY 4.0 (see LICENSE-RESEARCH.md)
+
+The MIT permission notice above is reproduced in full in LICENSE-CODE and is
+retained, unmodified, in upstream/LICENSE-CODE. It applies to the software in
+upstream/ and to no other material.
+
+The CC BY 4.0 attribution for research text is set out in ATTRIBUTION.md.
+Changes made to CC BY 4.0 material are recorded in CHANGES.md, as that licence
+requires. No changes were made to the vendored material.
+
+Third-party datasets referenced by this project remain the property of their
+owners and are not redistributed here. See PROVENANCE.md section 4.
+
+Neither Botshelo Mokoka nor any author cited in docs/REFERENCES.md has
+reviewed, approved, or endorsed this repository or any use Conxian makes of it.
+
+All material is provided without warranty of any kind.
